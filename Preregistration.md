@@ -151,5 +151,10 @@ See 20. Statistical models.
 
 _ristet brød, barnets navn, barnevaktens navn, navn på kjæledyr, «kommer og tar deg» lek, gå på do, god natt, ha det, klappe kake, snurre rundt, sååå stor, vær så snill, forte seg, gjøre seg ferdig, holde øye med, høre etter, følge etter, kle på, lage mat, late som, rive av, se på, skynde seg, slå seg, være glad i, sitter fast, deg selv, meg selv, seg selv, i stedet for, ved siden av, en annen_
 
+### Missing data
+The time between two observations of the same child differs both within a child and between children. For example, if for some children their vocabulary is provided every two months and for others every four months, in the second case one could speak of missing data. The model, however, will account for missing data, because we added age of the children as a fixed effect and a by-child random slope. For a few words, we also miss the information of frequency. After restructuring the data, the missing percentage lies at 0.009%, which is a small proportion. Therefore, we expect it to have no influence on the model.
+
+### Exploratory analysis (optional)
+In addition to the INT- and EXT-growth hypotheses, we retain the option to test further vocabulary growth scenarios.
 
 
