@@ -149,38 +149,7 @@ See 20. Statistical models.
 ### Data exclusion
 32 of the 731 words were deleted from the data frame because they would have distorted the results. The following words/expressions have been deleted, because they consist of multiple words, but we want to investigate the learning of single words:
 
-·       ristet brød
-·       barnets navn
-·       barnevaktens navn
-·       navn på kjæledyr
-·       «kommer og tar deg» lek
-·       gå på do
-·       god natt
-·       ha det
-·       klappe kake
-·       snurre rundt
-·       sååå stor
-·       vær så snill
-·       forte seg
-·       gjøre seg ferdig
-·       holde øye med
-·       høre etter
-·       følge etter
-·       kle på
-·       lage mat
-·       late som
-·       rive av
-·       se på
-·       skynde seg
-·       slå seg
-·       være glad i
-·       sitter fast
-·       deg selv
-·       meg selv
-·       seg selv
-·       i stedet for
-·       ved siden av
-·       en annen
+_ristet brød, barnets navn, barnevaktens navn, navn på kjæledyr, «kommer og tar deg» lek, gå på do, god natt, ha det, klappe kake, snurre rundt, sååå stor, vær så snill, forte seg, gjøre seg ferdig, holde øye med, høre etter, følge etter, kle på, lage mat, late som, rive av, se på, skynde seg, slå seg, være glad i, sitter fast, deg selv, meg selv, seg selv, i stedet for, ved siden av, en annen_
 
 
 
