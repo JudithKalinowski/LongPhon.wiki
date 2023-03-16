@@ -1,16 +1,16 @@
 Welcome to the LongPhon wiki!
 
 # Study Information
-1. Title of the project:
+## Title of the project:
 The development on early phonological networks: An analysis of individual longitudinal vocabulary growth
 
-2. Authors of the project:
+## Authors of the project:
 Judith Kalinowski, Laura Hansel, Michaela Vystrčilová, Alexander Ecker & Nivedita Mani
 
-3. Description of the project
+## Description of the project
 The influence of phonological similarity between words on the development of early vocabulary has caught the interest of language learning research in recent years. In order to investigate the influence of already learned words on the acquisition of new and phonologically similar words, the vocabulary of individual children must be analyzed over time, as each child learns in a different way. Previous research has used networks to represent children's vocabulary. However, these are based on data averaged over many children (Fourtassi et al., 2020; Siew & Vitevitch, 2020). Laing (2022) used data from individual children in her analysis, but only had a small data set. Because of the different data and the different phonological distances used in the previous studies, the results of the analyses differ: Fourtassi et al. (2020) showed that words that have many phonologically similar words in the children's linguistic environment are more likely to be learned earlier than words that have hardly any similar words in the environment (EXT). Laing (2022) found that previously learned words that are phonologically similar to many other previously learned words attract similar new words. Consequently, children would learn these first (INT). However, Siew & Vitevitch (2020) found that both INT and EXT are statistically significant predictors of word learning, but also argued that INT has a greater impact on phonological network growth. In the present work, we address the problem regarding different (non-longitudinal) data and phonological distances, thus making the results comparable. We use a large longitudinal data set of 1,565 Norwegian children, compare three different phonological distances, and apply them to our model. This allows us to investigate whether early lexicons grow in an INT- or EXT-like manner and whether different phonological distances lead to different results.
 
-4. Hypotheses
-4.1. Higher INT-values predict learning of words.
-4.2. Higher EXT-values predict learning of words.
-4.3. Different phonological distances (Levenshtein distance, Laing’s feature distance and our own feature distance) lead to different results in (4.1.) and (4.2.). Based on Fourtassi et al. (2020), we hypothesize that the EXT-values evolved from the Levenshtein distance predict learning. For the other two distances we hypothesize that the INT-values predict learning (cf. Laing, 2022).
+## Hypotheses
+1. Higher INT-values predict learning of words.
+2. Higher EXT-values predict learning of words.
+3. Different phonological distances (Levenshtein distance, Laing’s feature distance and our own feature distance) lead to different results in (1.) and (2.). Based on Fourtassi et al. (2020), we hypothesize that the EXT-values evolved from the Levenshtein distance predict learning. For the other two distances we hypothesize that the INT-values predict learning (cf. Laing, 2022).
