@@ -69,7 +69,26 @@ None.
 ### Computed variables:
 * Phonological distances: Our own feature distance (FDK), a distance similar to Laing (2022)’s distance (FDL), and the Levenshtein distance (LD). All distances were first IPA-transcribed. After calculating pairwise distances, we divided them by the longer phoneme length of the two words. We finally normalized the distances by dividing them by the highest distance of all word pairs in each of the three measurements.
 
-* FDK: Phoneme feature distance between word pairs with syllable permutations. Each phoneme was represented by a vector of its phoneme features. We split the words into their syllables and split them again into their onset, vowel, and coda. Within the onset, vowel, and coda, we moved the phonemes so that more similar phonemes of two compared syllables would be mapped onto each other (see Table 1).
+** FDK: Phoneme feature distance between word pairs with syllable permutations. Each phoneme was represented by a vector of its phoneme features. We split the words into their syllables and split them again into their onset, vowel, and coda. Within the onset, vowel, and coda, we moved the phonemes so that more similar phonemes of two compared syllables would be mapped onto each other (see Table 1).
 
-![Table1](https://user-images.githubusercontent.com/75787954/225594880-1de273b2-6b57-4fad-a86c-947cf709a7bb.png)
+![Table 1](https://user-images.githubusercontent.com/75787954/225594880-1de273b2-6b57-4fad-a86c-947cf709a7bb.png)
+
+Some words include very similar syllables, but do not have them in the same place of the word (e.g., football and ballplay). To not compare foot-ball and ball-play, but foot-play and ball-ball, we calculated the distance between all syllable permutations and took the minimum distance as our FDK. The distance is defined as the Euclidean distance between the vectors of each phoneme pair. We then summed up all distances to get the FDL of the word pair (see Figure 1).
+
+![Figure 1](https://user-images.githubusercontent.com/75787954/225595015-251d3aa4-67f6-44d5-920c-7026ea0cbd20.png)
+
+In case of a difference in phoneme length of the two syllables, we took the minimum distance of the permutations and added the mean of the missing phoneme(s) with all other phonemes of the shorter syllable. We did the same if the words had a different number of syllables, i.e., calculated the distances with the other syllables and took the mean distance as this syllable’s FDK (see Figure 2).
+
+![Figure 2](https://user-images.githubusercontent.com/75787954/225595101-189507a8-64fe-450c-b084-06f938e8ec53.png)
+
+** FDL: Phoneme feature distance between word pairs. Each phoneme was represented by a vector of its phoneme features. We split the words into their syllables and mapped the vowels of the syllables onto each other. In case of a difference in phoneme length of the two syllables, we added ‘empty phonemes’ to the shorter syllable, i.e., phonemes which are represented by a null vector. We did the same if the words had a different number of syllables. Afterwards, we calculated the Euclidean distance between the vectors of each phoneme pair. We then summed up all distances to get the FDL of the word pair (see Figure 1).
+
+** LD: Edit distance between word pairs. Calculates the distance by changing one word into another by the number of additions, deletions, or replacement of phonemes.
+
+![Figure 3](https://user-images.githubusercontent.com/75787954/225595234-c944e185-d6ac-4383-8e03-2a98dcbf5e66.png)
+
+* INT- and EXT-values for each word. The INT- and EXT-values are computed based on the connections between words in vocabulary networks. The connections between words exist if either (a) the phonological distance is smaller or equal 0.25 (threshold criterion) or (b) the phonological distance is not 0 (weighted edges criterion). In the latter, the connections get weighted, i.e., their weight equals 1 - the phonological distance. See Figure 10 and 11 for the calculation of the INT- and EXT-values.
+
+
+
 
