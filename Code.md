@@ -1,9 +1,11 @@
 _Anyone is very welcome to access and use my codes. Please indicate in your work if you have used any of it._
 
+In order to use the code, you must download the CDI data from wordbank.edu (Frank et al, 2017) via R, and information about Norwegian words from NLB.
+
 ### To get IPA-transcriptions of words
 1. Sampa_to_IPA.py (not my code; find information about the author in the script)
 2. Convert_sampa_ipa.py
-3. NLP_IPA.py
+3. NLB_IPA.py
 
 ### Calculation and analysis of phonological distances
 1. Phonological_distances.py
