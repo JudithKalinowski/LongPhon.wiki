@@ -125,18 +125,62 @@ Vocabulary growth research in the past has almost always only investigated nouns
 
 We will use the glmer function from the lme4 R library to fit a generalized linear mixed model with ‘binomial’ as family argument and the link function ‘logit’. Into all models we shall include all theoretically identifiable random slopes (see 20.2.). We shall also try to include parameters for the correlations among random intercepts and slopes, but if a model including them fails to converge or the majority of the absolute correlation parameters is estimated to be close to 1, we shall drop them. Furthermore, if a model does not converge, we shall try different optimizers such as those provided by ‘nloptwrap’, and we shall first try the optimization method ‘bobyqa’. All models will be fitted on complete data sets and all quantitative predictor variables will be z-transformed. To analyze the model outputs, we will conduct full-null model comparisons. This will be targeted against the predictors we are genuinely interested in (INT and EXT). As null model we define model (1).
 
-1. learned ∼ age + length + frequency +
+(1) learned ∼ age + length + frequency +
     (1 + length + frequency + (INT + EXT) * age | child) +
     (1 + frequency + length + age * (INT + EXT) | cat) +
     (1 + age * INT | word)
 
 To take the two different vocabulary growth scenarios into account, we add both the INT- and EXT-values as fixed effects including an interaction with age, because the way the network grows (INT or EXT) could change with age. This defines the full model (2).
 
-(2)	learned ∼ (INT + EXT) ∗ age + length + frequency +
-(1 + length + frequency + (INT + EXT) * age | child) +
-(1 + frequency + length + age * (INT + EXT) | cat) +
-(1 + age * INT | word)
+(2) learned ∼ (INT + EXT) ∗ age + length + frequency +
+    (1 + length + frequency + (INT + EXT) * age | child) +
+    (1 + frequency + length + age * (INT + EXT) | cat) +
+    (1 + age * INT | word)
 
+To get insights into the impact of the three different phonological distance measurements (compare 18.1.), and the impact of the threshold- and weighted edges criterion (compare 18.2.), we set up the same models six times, but choose different INT- and EXT-values which are based on the different phonological distance measurements and the different word connection criteria. We then compare the models by means of Akaike weights and evidence ratios. Furthermore, we shall compare each full model with the null model using a likelihood ratio chi squared test (LRT), R-function drop1. In case a full-null model comparison reveals significance, we shall first utilize an LRT to test the significance of the interactions. If both are significant, we shall plot the model together with the data to infer about the patterns of the effects. In case interaction is not significant, we shall remove it to infer about the respective main effect. In case the full-null model comparison does not reveal significance, we shall conclude that we do not find evidence that the respected INT-/EXT-measure affected the probability to learn words.
+
+
+### Transformations
+We will log-transform the frequency of words and also all the INT and EXT measures, and after that z-transform all covariates (i.e., quantitative predictors).
+
+### Inference criteria
+See 20. Statistical models.
+
+### Data exclusion
+32 of the 731 words were deleted from the data frame because they would have distorted the results. The following words/expressions have been deleted, because they consist of multiple words, but we want to investigate the learning of single words:
+
+·       ristet brød
+·       barnets navn
+·       barnevaktens navn
+·       navn på kjæledyr
+·       «kommer og tar deg» lek
+·       gå på do
+·       god natt
+·       ha det
+·       klappe kake
+·       snurre rundt
+·       sååå stor
+·       vær så snill
+·       forte seg
+·       gjøre seg ferdig
+·       holde øye med
+·       høre etter
+·       følge etter
+·       kle på
+·       lage mat
+·       late som
+·       rive av
+·       se på
+·       skynde seg
+·       slå seg
+·       være glad i
+·       sitter fast
+·       deg selv
+·       meg selv
+·       seg selv
+·       i stedet for
+·       ved siden av
+·       en annen
 
 
 
