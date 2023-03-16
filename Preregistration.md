@@ -98,6 +98,19 @@ In case of a difference in phoneme length of the two syllables, we took the mini
 ### Indices
 None.
 
+# Analysis Plan
+
+### Statistical models
+Mixed effects logistic regression models.
+
+1. **Binary dependent variable** (learned): The word can be produced (1) or not (0) in each observation.
+2. **Independent variables**:
+Our main predictor is the INT-/ EXT-values. The independent variables word length and word frequency are known to influence word learning such that shorter words are learned earlier than longer words, and more frequent words are learned earlier than less frequent words. We account for variability among children by adding child as a random intercepts effect with by-child random slopes for the effects of age, INT- and EXT-values as their effect might differ between children.
+
+Vocabulary growth research in the past has almost always only investigated nouns, as first words of children are highly biased towards nouns (e.g., Hills et al. 2009, Fourtassi et al. 2020, Siew & Vitevitch 2020). We will therefore add a random intercepts effect of category and by-category random slope for the effect of frequency, word length and INT- and EXT-values and age of the child because all of them differ between the words’ categories. To account for differences between words, we finally add a random intercepts effect of word (not nested in cat since each word belongs to only one category) and a by-word random slope for the effect of INT, age and their interaction.
+
+
+
 
 
 
