@@ -14,3 +14,22 @@ The influence of phonological similarity between words on the development of ear
 1. Higher INT-values predict learning of words.
 2. Higher EXT-values predict learning of words.
 3. Different phonological distances (Levenshtein distance, Laing’s feature distance and our own feature distance) lead to different results in (1.) and (2.). Based on Fourtassi et al. (2020), we hypothesize that the EXT-values evolved from the Levenshtein distance predict learning. For the other two distances we hypothesize that the INT-values predict learning (cf. Laing, 2022).
+
+
+# Design Plan
+
+### Study type
+Computational analysis of existing CDI data from wordbank.edu. No data will be collected.
+
+### Blinding
+No blinding is involved in this study.
+
+### Is there any additional blinding in this study?
+No.
+
+### Study design
+Mixed effects logistic regression (for more details see 20. Statistical models) with nested model comparison.
+
+### Randomization (optional)
+Not applicable.
+
