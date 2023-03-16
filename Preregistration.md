@@ -85,13 +85,13 @@ None.
 
 * * LD: Edit distance between word pairs. Calculates the distance by changing one word into another by the number of additions, deletions, or replacement of phonemes.
 
-![Figure 3](https://user-images.githubusercontent.com/75787954/225595234-c944e185-d6ac-4383-8e03-2a98dcbf5e66.png)
+    ![Figure 3](https://user-images.githubusercontent.com/75787954/225595234-c944e185-d6ac-4383-8e03-2a98dcbf5e66.png)
 
 * INT- and EXT-values for each word. The INT- and EXT-values are computed based on the connections between words in vocabulary networks. The connections between words exist if either (a) the phonological distance is smaller or equal 0.25 (threshold criterion) or (b) the phonological distance is not 0 (weighted edges criterion). In the latter, the connections get weighted, i.e., their weight equals 1 - the phonological distance. See Figure 10 and 11 for the calculation of the INT- and EXT-values.
 
-![Figure 10](https://user-images.githubusercontent.com/75787954/225595873-0413aca2-2eb5-4263-a795-16b4b8e201a5.png)
+     ![Figure 10](https://user-images.githubusercontent.com/75787954/225595873-0413aca2-2eb5-4263-a795-16b4b8e201a5.png)
 
-![Figure 11](https://user-images.githubusercontent.com/75787954/225595920-9aff6da2-13b2-4e15-9366-0eb58c69e45d.png)
+     ![Figure 11](https://user-images.githubusercontent.com/75787954/225595920-9aff6da2-13b2-4e15-9366-0eb58c69e45d.png)
 
 * Word length in phonemes.
 
