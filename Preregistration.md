@@ -57,3 +57,19 @@ Not applicable
 ### Stopping rule
 Not applicable
 
+
+# Variables
+
+### Manipulated variables
+None.
+
+### Measured variables
+None.
+
+### Computed variables:
+* Phonological distances: Our own feature distance (FDK), a distance similar to Laing (2022)’s distance (FDL), and the Levenshtein distance (LD). All distances were first IPA-transcribed. After calculating pairwise distances, we divided them by the longer phoneme length of the two words. We finally normalized the distances by dividing them by the highest distance of all word pairs in each of the three measurements.
+
+* FDK: Phoneme feature distance between word pairs with syllable permutations. Each phoneme was represented by a vector of its phoneme features. We split the words into their syllables and split them again into their onset, vowel, and coda. Within the onset, vowel, and coda, we moved the phonemes so that more similar phonemes of two compared syllables would be mapped onto each other (see Table 1).
+
+![Table1](https://user-images.githubusercontent.com/75787954/225594880-1de273b2-6b57-4fad-a86c-947cf709a7bb.png)
+
