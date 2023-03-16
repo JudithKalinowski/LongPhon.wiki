@@ -125,7 +125,10 @@ Vocabulary growth research in the past has almost always only investigated nouns
 
 We will use the glmer function from the lme4 R library to fit a generalized linear mixed model with ‘binomial’ as family argument and the link function ‘logit’. Into all models we shall include all theoretically identifiable random slopes (see 20.2.). We shall also try to include parameters for the correlations among random intercepts and slopes, but if a model including them fails to converge or the majority of the absolute correlation parameters is estimated to be close to 1, we shall drop them. Furthermore, if a model does not converge, we shall try different optimizers such as those provided by ‘nloptwrap’, and we shall first try the optimization method ‘bobyqa’. All models will be fitted on complete data sets and all quantitative predictor variables will be z-transformed. To analyze the model outputs, we will conduct full-null model comparisons. This will be targeted against the predictors we are genuinely interested in (INT and EXT). As null model we define model (1).
 
-
+(1) learned ∼ age + length + frequency +
+(1 + length + frequency + (INT + EXT) * age | child) +
+(1 + frequency + length + age * (INT + EXT) | cat) +
+(1 + age * INT | word)
 
 
 
