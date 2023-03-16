@@ -33,3 +33,27 @@ Mixed effects logistic regression (for more details see 20. Statistical models) 
 ### Randomization (optional)
 Not applicable.
 
+
+# Sampling Plan
+
+### Existing data: 
+* Norwegian longitudinal vocabulary corpus (Words and Sentences) from wordbank.edu, telling us which child could produce at which observation which words.
+* Child, age of the child, grammatical word category (from wordbank.edu; Frank et al., 2017), word frequency from NoWaC (Guevara, 2010)
+* IPA-transcriptions of the words from the Norwegian Web as Corpus Guevara (2010); we had a few missing IPA-transcriptions added by hand by a Norwegian linguist.
+* Phoneme Features from PHOIBLE (Moran & McCloy, 2019).
+
+### Explanation of existing data
+We do not collect any data but use data which were collected by other researchers.
+
+### Data collection procedures
+No data will be collected for the study.
+
+### Sample size
+The Norwegian longitudinal vocabulary corpus (Words and Sentences) from wordbank contains data from 8,753 observations, 4,609 different children and 731 words. Since we are interested in longitudinal vocabulary development, we deleted all data from children with only one observation, which resulted in data from 1,565 children with 5,709 surveys. Furthermore, some words/expressions were deleted from the data frame because they would have distorted the results (see 23. Data exclusion for explanation), leaving 699 words for our analysis. Find a list of excluded words in 23. Data exclusion.
+
+### Sample size rationale
+Not applicable
+
+### Stopping rule
+Not applicable
+
