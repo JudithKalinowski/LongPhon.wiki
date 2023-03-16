@@ -119,9 +119,11 @@ Vocabulary growth research in the past has almost always only investigated nouns
 – Age: Age of the child; z-transformed.
 
 2. Random effects:
--	Child: each individual child with by-child random slopes for the interaction of age with INT- and EXT-values (and the respective main effects), word length and word frequency.
--	Cat: Category of a word with by-category random slopes for the effect of word frequency, word length, and the interaction between INT- and EXT-values with age of the child.
--	Word: the specific word and by-word random slopes of INT, age, and their interaction.
+- Child: each individual child with by-child random slopes for the interaction of age with INT- and EXT-values (and the respective main effects), word length and word frequency.
+- Cat: Category of a word with by-category random slopes for the effect of word frequency, word length, and the interaction between INT- and EXT-values with age of the child.
+- Word: the specific word and by-word random slopes of INT, age, and their interaction.
+
+We will use the glmer function from the lme4 R library to fit a generalized linear mixed model with ‘binomial’ as family argument and the link function ‘logit’. Into all models we shall include all theoretically identifiable random slopes (see 20.2.). We shall also try to include parameters for the correlations among random intercepts and slopes, but if a model including them fails to converge or the majority of the absolute correlation parameters is estimated to be close to 1, we shall drop them. Furthermore, if a model does not converge, we shall try different optimizers such as those provided by ‘nloptwrap’, and we shall first try the optimization method ‘bobyqa’. All models will be fitted on complete data sets and all quantitative predictor variables will be z-transformed. To analyze the model outputs, we will conduct full-null model comparisons. This will be targeted against the predictors we are genuinely interested in (INT and EXT). As null model we define model (1).
 
 
 
